@@ -51,7 +51,7 @@ export default function HeroHeader() {
           onClick={closeMenu}
         >
           <img
-            src="/logo/nikkora-digital-agency-modern-black-logo.png"
+            src="logo/nikkora-digital-agency-modern-black-logo.png"
             alt="Logo digitalne agencije Nikkora"
             className="hero-logo"
           />

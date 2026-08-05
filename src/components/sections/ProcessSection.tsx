@@ -20,7 +20,7 @@ const steps = [
     title: "Development",
     text: "Moderna frontend arhitektura, performantni kod, responzivni layouti i čiste inženjerske prakse osiguravaju da svaki proizvod bude dugoročno održiv.",
     image:
-      "/images/businessman-breaking-through-red-wall-innovation-concept.png",
+      "images/businessman-breaking-through-red-wall-innovation-concept.png",
     alt: "Ilustracija osobe koja prolazi kroz otvor u velikom zidu, kao simbol probijanja prepreka i inovacije.",
   },
   {
@@ -28,7 +28,7 @@ const steps = [
     title: "Lansiranje",
     text: "Nakon detaljnog testiranja deployujemo, optimizujemo i pratimo projekat, kako bi sve radilo stabilno dok vaš tim dobija kompletan handoff.",
     image:
-      "/images/inspired-by-the-fear-of-being-average-motivational-quote.png",
+      "images/inspired-by-the-fear-of-being-average-motivational-quote.png",
     alt: "Motivacioni poster sa snažnom tipografijom na tamnoj teksturisanoj pozadini.",
   },
 ];

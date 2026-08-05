@@ -123,7 +123,7 @@ export default function Hero({ startAnimation }: HeroProps) {
           aria-label="Dinamičan video prikaz web aplikacija, responzivnih web sajtova i UX/UI dizajna koje izrađuje digitalna agencija Nikkora."
         >
           <source
-            src="/videos/nikkora-digital-agency-web-app-portfolio-showreel.mp4"
+            src="videos/nikkora-digital-agency-web-app-portfolio-showreel.mp4"
             type="video/mp4"
           />
           Vaš pregledač ne podržava video tag. Pogledajte Nikkora portfolio na
