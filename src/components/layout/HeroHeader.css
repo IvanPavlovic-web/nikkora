@@ -1,0 +1,254 @@
+.hero-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  background: rgba(255, 255, 255, 0.78);
+  border-bottom: 1px solid rgba(10, 10, 10, 0.08);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  transform: translateY(0);
+  transition:
+    transform 0.3s ease,
+    background-color 0.3s ease;
+}
+
+.hero-header.is-hidden {
+  transform: translateY(-100%);
+}
+
+.hero-header.is-menu-open {
+  transform: translateY(0);
+}
+
+.hero-header-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+
+@media (min-width: 768px) {
+  .hero-header-container {
+    padding-top: 1.25rem;
+    padding-bottom: 1.25rem;
+  }
+}
+
+.hero-logo-link {
+  flex-shrink: 0;
+  display: inline-flex;
+}
+
+.hero-logo {
+  flex-shrink: 0;
+  height: 2rem;
+  width: auto;
+}
+
+@media (min-width: 768px) {
+  .hero-logo {
+    height: 2.5rem;
+  }
+}
+
+.hero-nav {
+  display: none;
+  flex: 1;
+  align-items: center;
+  gap: 2rem;
+  margin-left: auto;
+}
+
+.hero-nav-links {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 2.5rem;
+  margin-left: auto;
+}
+
+@media (min-width: 768px) {
+  .hero-nav {
+    display: flex;
+  }
+}
+
+@media (min-width: 1024px) {
+  .hero-nav-links {
+    gap: 4rem;
+  }
+}
+
+.nav-item {
+  position: relative;
+  display: block;
+  height: 1.25rem;
+  overflow: hidden;
+  font-family: "Inter", sans-serif;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  color: rgba(0, 0, 0, 0.72);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.nav-item:hover,
+.nav-item:focus-visible {
+  color: var(--ink);
+}
+
+.nav-item-text {
+  display: block;
+  transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.nav-item:hover .nav-item-text,
+.nav-item:focus-visible .nav-item-text {
+  transform: translateY(-100%);
+}
+
+.nav-item-text:last-child {
+  position: absolute;
+  left: 0;
+  top: 100%;
+  display: block;
+}
+
+.nav-contact-cta {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: auto;
+  padding: 0.8rem 1.25rem;
+  border-radius: 999px;
+  overflow: hidden;
+  background: #0a0a0a;
+  color: #ffffff;
+  border: 1px solid #0a0a0a;
+  font-size: 0.875rem;
+  font-weight: 700;
+  line-height: 1;
+  text-decoration: none;
+  transition:
+    color 0.3s ease,
+    transform 0.25s ease,
+    border-color 0.3s ease;
+  z-index: 0;
+}
+
+.nav-contact-cta::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: #ffffff;
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.nav-contact-cta:hover,
+.nav-contact-cta:focus-visible {
+  color: #0a0a0a;
+  border-color: #0a0a0a;
+  transform: translateY(-1px);
+}
+
+.nav-contact-cta:hover::before,
+.nav-contact-cta:focus-visible::before {
+  transform: scaleX(1);
+}
+
+.nav-contact-cta-mobile {
+  display: inline-flex;
+  margin-left: auto;
+}
+
+.hero-menu-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  background: #ffffff;
+  border: 1px solid rgba(10, 10, 10, 0.14);
+  border-radius: 999px;
+  color: var(--ink);
+  font-size: 1.5rem;
+  cursor: pointer;
+  padding: 0;
+}
+
+.hero-mobile-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  padding: 1rem clamp(1.25rem, 5vw, 5rem) 1.5rem;
+  background: rgba(255, 255, 255, 0.96);
+  border-top: 1px solid rgba(10, 10, 10, 0.08);
+}
+
+.hero-mobile-contact {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 1rem 1.25rem;
+  border-radius: 999px;
+  background: #0a0a0a;
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+@media (max-width: 767px) {
+  .hero-header-container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .hero-logo {
+    height: 1.9rem;
+  }
+
+  .hero-nav-links {
+    gap: 1rem;
+  }
+
+  .nav-contact-cta {
+    display: none;
+  }
+
+  .hero-menu-btn {
+    width: 2.5rem;
+    height: 2.5rem;
+  }
+
+  .nav-item {
+    font-size: 0.95rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .hero-menu-btn,
+  .nav-contact-cta-mobile,
+  .hero-mobile-nav {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-header,
+  .nav-item,
+  .nav-item-text,
+  .nav-contact-cta,
+  .nav-contact-cta::before {
+    transition: none !important;
+  }
+}

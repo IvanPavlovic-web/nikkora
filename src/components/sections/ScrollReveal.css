@@ -1,0 +1,18 @@
+.scroll-reveal {
+  margin: 0;
+  text-align: center;
+}
+
+.scroll-reveal-text {
+  font-size: inherit;
+  font-weight: inherit;
+  letter-spacing: inherit;
+  color: inherit;
+  line-height: inherit;
+  margin: 0;
+  font-family: inherit;
+}
+
+.word {
+  display: inline-block;
+}

@@ -1,0 +1,52 @@
+.custom-cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.625rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  white-space: nowrap;
+  border-radius: 50%;
+  will-change: transform;
+  transition:
+    width 0.25s ease,
+    height 0.25s ease,
+    margin 0.25s ease;
+
+  /* Ovo je ključ: bijela pozadina + difference blend = 
+     automatski negative efekat na bilo čemu ispod kursora */
+  width: 8px;
+  height: 8px;
+  margin: -4px 0 0 -4px;
+  background-color: #fff;
+  color: transparent;
+  mix-blend-mode: difference;
+}
+
+.custom-cursor.hover {
+  width: 36px;
+  height: 36px;
+  margin: -18px 0 0 -18px;
+}
+
+.custom-cursor.explore {
+  width: 104px;
+  height: 104px;
+  margin: -52px 0 0 -52px;
+  background-color: #fff;
+  color: #000;
+  /* explore stanje ima tekst pa mora ostati čitljivo,
+     zato ovdje isključujemo difference blend */
+  mix-blend-mode: normal;
+}
+
+@media (max-width: 1023px), (hover: none) {
+  .custom-cursor {
+    display: none;
+  }
+}

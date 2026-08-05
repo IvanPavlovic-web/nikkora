@@ -1,0 +1,140 @@
+.process-section {
+  background: #101012;
+  color: #f5f5f2;
+  padding: 160px 0;
+}
+
+.process-header {
+  max-width: 760px;
+  margin-bottom: 120px;
+}
+
+.process-header span {
+  display: inline-block;
+  margin-bottom: 20px;
+  font-size: 12px;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.45);
+}
+
+.process-header h2 {
+  margin: 0;
+  font-size: clamp(42px, 5vw, 72px);
+  line-height: 1;
+  letter-spacing: -0.05em;
+  font-weight: 500;
+}
+
+.process-header p {
+  margin-top: 28px;
+  max-width: 620px;
+  color: rgba(255, 255, 255, 0.6);
+  line-height: 1.8;
+  font-size: 18px;
+}
+
+.process-list {
+  display: flex;
+  flex-direction: column;
+  gap: 180px;
+}
+
+.process-item {
+  display: grid;
+  grid-template-columns: 480px 1fr;
+  gap: 80px;
+  align-items: start;
+}
+
+.process-content {
+  position: sticky;
+  top: 120px;
+}
+
+.process-number {
+  display: block;
+  margin-bottom: 24px;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.35);
+  letter-spacing: 0.25em;
+}
+
+.process-content h3 {
+  margin: 0;
+  font-size: clamp(36px, 3vw, 52px);
+  font-weight: 500;
+  letter-spacing: -0.04em;
+}
+
+.process-content p {
+  margin-top: 22px;
+  color: rgba(255, 255, 255, 0.62);
+  line-height: 1.9;
+  font-size: 17px;
+  max-width: 420px;
+}
+
+.process-image {
+  border-radius: 24px;
+  overflow: hidden;
+  background: #18181b;
+}
+
+.process-image img {
+  width: 100%;
+  display: block;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  transition: transform 0.8s cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+.process-image:hover img {
+  transform: scale(1.06);
+}
+
+@media (max-width: 1100px) {
+  .process-item {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .process-content {
+    position: relative;
+    top: auto;
+  }
+
+  .process-list {
+    gap: 100px;
+  }
+}
+
+@media (max-width: 768px) {
+  .process-section {
+    padding: 100px 0;
+  }
+
+  .process-header {
+    margin-bottom: 70px;
+  }
+
+  .process-header p {
+    font-size: 16px;
+  }
+
+  .process-content h3 {
+    font-size: 32px;
+  }
+
+  .process-content p {
+    font-size: 15px;
+  }
+
+  .process-list {
+    gap: 70px;
+  }
+
+  .process-image {
+    border-radius: 18px;
+  }
+}

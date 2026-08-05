@@ -1,0 +1,165 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+
+.contact-wrapper {
+  width: 100%;
+  background-color: #ffffff;
+  font-family:
+    "Inter",
+    -apple-system,
+    BlinkMacSystemFont,
+    sans-serif;
+}
+
+.contact-container {
+  width: 100%;
+  max-width: 860px;
+  margin: 0 auto;
+  padding: clamp(4rem, 10vw, 7rem) clamp(1.5rem, 5vw, 3rem);
+  display: flex;
+  flex-direction: column;
+  gap: clamp(2.5rem, 6vw, 3.5rem);
+}
+
+/* Header */
+.contact-header {
+  text-align: center;
+}
+
+.contact-heading {
+  font-size: clamp(2rem, 4.5vw, 3.25rem);
+  line-height: 1.15;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: #0a0a0a;
+  margin: 0;
+}
+
+.contact-subheading {
+  font-size: clamp(1rem, 1.8vw, 1.15rem);
+  line-height: 1.5;
+  color: rgba(0, 0, 0, 0.6);
+  margin: 0.75rem auto 0;
+  max-width: 420px;
+}
+
+/* Channel grid */
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
+
+.contact-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 2.5rem 1.5rem;
+  background: #ffffff;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  border-radius: 1rem;
+  color: #0a0a0a;
+  text-decoration: none;
+  transition:
+    border-color 0.2s ease,
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.contact-card:hover,
+.contact-card:focus-visible {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08);
+}
+
+.contact-card-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.04);
+  color: #0a0a0a;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.contact-card-icon svg {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.contact-card-label {
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+/* Restrained per-brand accents, only on hover/focus */
+.contact-card-whatsapp:hover .contact-card-icon,
+.contact-card-whatsapp:focus-visible .contact-card-icon {
+  background: #25d366;
+  color: #ffffff;
+}
+
+.contact-card-whatsapp:hover,
+.contact-card-whatsapp:focus-visible {
+  border-color: #25d366;
+}
+
+.contact-card-viber:hover .contact-card-icon,
+.contact-card-viber:focus-visible .contact-card-icon {
+  background: #7360f2;
+  color: #ffffff;
+}
+
+.contact-card-viber:hover,
+.contact-card-viber:focus-visible {
+  border-color: #7360f2;
+}
+
+.contact-card-email:hover .contact-card-icon,
+.contact-card-email:focus-visible .contact-card-icon {
+  background: #0a0a0a;
+  color: #ffffff;
+}
+
+.contact-card-email:hover,
+.contact-card-email:focus-visible {
+  border-color: #0a0a0a;
+}
+
+.contact-card:focus-visible {
+  outline: 3px solid #1a73e8;
+  outline-offset: 3px;
+}
+
+@media (max-width: 640px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-card {
+    flex-direction: row;
+    justify-content: flex-start;
+    text-align: left;
+    padding: 1.25rem 1.5rem;
+  }
+
+  .contact-card-label {
+    text-align: left;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .contact-card {
+    transition: none !important;
+  }
+
+  .contact-card:hover,
+  .contact-card:focus-visible {
+    transform: none;
+  }
+}

@@ -1,0 +1,438 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+
+.services-wrapper {
+  width: 100%;
+  background-color: #ffffff;
+  font-family:
+    "Inter",
+    -apple-system,
+    BlinkMacSystemFont,
+    sans-serif;
+}
+
+.services-header {
+  padding: clamp(3rem, 8vw, 8rem) clamp(1.5rem, 5vw, 3rem) 3rem;
+  max-width: 100%;
+  cursor: pointer;
+}
+
+/* What we offer hover container */
+.services-header-content {
+  position: relative;
+  display: inline-block;
+  min-height: clamp(4rem, 8vw, 6rem);
+}
+
+/* Default "What we offer" text */
+.services-header-default {
+  transition:
+    opacity 0.8s ease,
+    transform 0.8s ease;
+}
+
+.services-header:hover .services-header-default {
+  opacity: 0;
+  transform: translateY(-15px);
+  transition:
+    opacity 0.4s ease,
+    transform 0.4s ease;
+}
+
+/* Hover reveal text */
+.services-header-hover {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  transform: translateY(-50%);
+  opacity: 0;
+  pointer-events: none;
+  font-size: clamp(3rem, 6vw, 5rem);
+  line-height: 1.1;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: #0a0a0a;
+  white-space: nowrap;
+  font-family:
+    "Inter",
+    -apple-system,
+    BlinkMacSystemFont,
+    sans-serif;
+  display: inline-flex;
+  gap: 0;
+}
+
+.services-header:hover .services-header-hover {
+  opacity: 1;
+}
+
+.services-header-hover .word {
+  opacity: 0;
+  transform: translateY(20px);
+  filter: blur(8px);
+  transition: all 1s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  display: inline-block;
+}
+
+.services-header:hover .services-header-hover .word {
+  opacity: 1;
+  transform: translateY(0);
+  filter: blur(0px);
+}
+
+/* Stagger delay for "What we offer" hover text */
+.services-header:hover .services-header-hover .word:nth-child(1) {
+  transition-delay: 0s;
+}
+.services-header:hover .services-header-hover .word:nth-child(2) {
+  transition-delay: 0.08s;
+}
+.services-header:hover .services-header-hover .word:nth-child(3) {
+  transition-delay: 0.16s;
+}
+.services-header:hover .services-header-hover .word:nth-child(4) {
+  transition-delay: 0.24s;
+}
+.services-header:hover .services-header-hover .word:nth-child(5) {
+  transition-delay: 0.32s;
+}
+.services-header:hover .services-header-hover .word:nth-child(6) {
+  transition-delay: 0.4s;
+}
+.services-header:hover .services-header-hover .word:nth-child(7) {
+  transition-delay: 0.48s;
+}
+.services-header:hover .services-header-hover .word:nth-child(8) {
+  transition-delay: 0.56s;
+}
+.services-header:hover .services-header-hover .word:nth-child(9) {
+  transition-delay: 0.64s;
+}
+.services-header:hover .services-header-hover .word:nth-child(10) {
+  transition-delay: 0.72s;
+}
+.services-header:hover .services-header-hover .word:nth-child(11) {
+  transition-delay: 0.8s;
+}
+.services-header:hover .services-header-hover .word:nth-child(12) {
+  transition-delay: 0.88s;
+}
+.services-header:hover .services-header-hover .word:nth-child(13) {
+  transition-delay: 0.96s;
+}
+.services-header:hover .services-header-hover .word:nth-child(14) {
+  transition-delay: 1.04s;
+}
+
+/* ScrollReveal override - remove default animations since we're using hover */
+.services-reveal-text {
+  font-size: clamp(3rem, 6vw, 5rem);
+  line-height: 1.1;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: #0a0a0a;
+  margin: 0;
+}
+
+.services-section {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 0;
+}
+
+.services-row {
+  position: relative;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(1rem, 3vw, 2.5rem);
+  padding: clamp(1.75rem, 3.5vw, 2.75rem) clamp(1.5rem, 5vw, 3rem);
+  cursor: pointer;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.12);
+  color: #0d0d0d;
+  transition: color 0.25s ease;
+  z-index: 1;
+  isolation: isolate;
+  font-family:
+    "Inter",
+    -apple-system,
+    BlinkMacSystemFont,
+    sans-serif;
+  min-height: clamp(4rem, 8vw, 6rem);
+}
+
+.services-row:first-child {
+  border-top: 1px solid rgba(0, 0, 0, 0.12);
+}
+
+/* Expanding background effect */
+.services-row::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: #0a0a0a;
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+  z-index: -1;
+}
+
+.services-row:hover::before {
+  transform: scaleX(1);
+}
+
+.services-row:hover {
+  color: #ffffff;
+  border-color: transparent;
+}
+
+/* Container for the content that will be revealed */
+.services-content-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: clamp(4rem, 8vw, 6rem);
+}
+
+/* Default content */
+.services-default-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(1rem, 3vw, 2.5rem);
+  width: 100%;
+  transition:
+    opacity 0.8s ease,
+    transform 0.8s ease;
+}
+
+.services-row:hover .services-default-content {
+  opacity: 0;
+  transform: translateY(-15px);
+  transition:
+    opacity 0.4s ease,
+    transform 0.4s ease;
+}
+
+/* Hover content with ScrollReveal effect */
+.services-hover-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100%;
+  text-align: center;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.services-row:hover .services-hover-content {
+  opacity: 1;
+}
+
+/* Hover word styling */
+.services-hover-word {
+  font-size: clamp(2rem, 5vw, 4.25rem);
+  line-height: 1;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+  font-family:
+    "Inter",
+    -apple-system,
+    BlinkMacSystemFont,
+    sans-serif;
+  color: #ffffff;
+  display: inline-flex;
+  gap: 0;
+}
+
+.services-hover-word .word {
+  opacity: 0;
+  transform: translateY(20px);
+  filter: blur(8px);
+  transition: all 1s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  display: inline-block;
+}
+
+.services-row:hover .services-hover-word .word {
+  opacity: 1;
+  transform: translateY(0);
+  filter: blur(0px);
+}
+
+/* Stagger delay for each word - spread over 1 second for complete reveal */
+.services-row:hover .services-hover-word .word:nth-child(1) {
+  transition-delay: 0s;
+}
+.services-row:hover .services-hover-word .word:nth-child(2) {
+  transition-delay: 0.08s;
+}
+.services-row:hover .services-hover-word .word:nth-child(3) {
+  transition-delay: 0.16s;
+}
+.services-row:hover .services-hover-word .word:nth-child(4) {
+  transition-delay: 0.24s;
+}
+.services-row:hover .services-hover-word .word:nth-child(5) {
+  transition-delay: 0.32s;
+}
+.services-row:hover .services-hover-word .word:nth-child(6) {
+  transition-delay: 0.4s;
+}
+.services-row:hover .services-hover-word .word:nth-child(7) {
+  transition-delay: 0.48s;
+}
+.services-row:hover .services-hover-word .word:nth-child(8) {
+  transition-delay: 0.56s;
+}
+.services-row:hover .services-hover-word .word:nth-child(9) {
+  transition-delay: 0.64s;
+}
+.services-row:hover .services-hover-word .word:nth-child(10) {
+  transition-delay: 0.72s;
+}
+.services-row:hover .services-hover-word .word:nth-child(11) {
+  transition-delay: 0.8s;
+}
+.services-row:hover .services-hover-word .word:nth-child(12) {
+  transition-delay: 0.88s;
+}
+
+/* index number - stays visible */
+.services-index {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  width: 7.5rem;
+  flex-shrink: 0;
+  font-family: "JetBrains Mono", "Roboto Mono", ui-monospace, monospace;
+  font-size: 0.85rem;
+  letter-spacing: 0.05em;
+}
+
+.services-index-number {
+  color: #6b9080;
+  transition: all 0.6s ease;
+}
+
+.services-row:hover .services-index-number {
+  color: rgba(255, 255, 255, 0.6);
+  opacity: 0;
+  transform: translateY(-10px);
+}
+
+/* main label */
+.services-label {
+  margin: 0;
+  font-size: clamp(2rem, 5vw, 4.25rem);
+  line-height: 1;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+  text-align: center;
+  font-family:
+    "Inter",
+    -apple-system,
+    BlinkMacSystemFont,
+    sans-serif;
+}
+
+/* secondary muted tag */
+.services-tag {
+  font-size: 0.9rem;
+  letter-spacing: 0.02em;
+  color: rgba(0, 0, 0, 0.35);
+  transition: all 0.6s ease;
+  white-space: nowrap;
+  font-family:
+    "Inter",
+    -apple-system,
+    BlinkMacSystemFont,
+    sans-serif;
+}
+
+.services-row:hover .services-tag {
+  color: rgba(255, 255, 255, 0.55);
+  opacity: 0;
+  transform: translateY(-10px);
+}
+
+@media (max-width: 860px) {
+  .services-header {
+    padding: clamp(2rem, 5vw, 4rem) 1.5rem 2rem;
+  }
+
+  .services-header-hover {
+    font-size: clamp(2.5rem, 8vw, 3.5rem);
+  }
+
+  .services-row {
+    flex-wrap: wrap;
+    row-gap: 0.5rem;
+    padding: clamp(1.75rem, 3.5vw, 2.75rem) 1.5rem;
+  }
+
+  .services-content-wrapper {
+    flex-wrap: wrap;
+    row-gap: 0.5rem;
+    min-height: auto;
+  }
+
+  .services-default-content {
+    flex-wrap: wrap;
+    row-gap: 0.5rem;
+  }
+
+  .services-label {
+    white-space: normal;
+    font-size: clamp(1.75rem, 6vw, 2.5rem);
+    flex: 1;
+    text-align: center;
+  }
+
+  .services-hover-word {
+    white-space: normal;
+    font-size: clamp(1.75rem, 6vw, 2.5rem);
+  }
+
+  .services-tag {
+    width: 100%;
+    text-align: center;
+    padding-left: 0;
+  }
+
+  .services-index {
+    width: auto;
+  }
+}
+
+@media (max-width: 640px), (hover: none) {
+  .services-row {
+    min-height: auto;
+    padding: 1.25rem 1rem;
+  }
+
+  .services-row:hover .services-default-content,
+  .services-row:focus-within .services-default-content {
+    opacity: 1;
+    transform: none;
+  }
+
+  .services-row:hover .services-hover-content,
+  .services-row:focus-within .services-hover-content,
+  .services-header-hover {
+    opacity: 0 !important;
+    transform: none !important;
+  }
+
+  .services-row:hover .services-index-number,
+  .services-row:hover .services-tag {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
